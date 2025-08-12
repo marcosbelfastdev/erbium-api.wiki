@@ -24,7 +24,7 @@ git clone https://github.com/marcosbelfastdev/erbium-api.git
 cd erbium-api
 git checkout release/v0.2.0-alpha
 
-
+```markdown
 ### 2. Or clone just the erbium-client repository which contains Erbium dependency
 ```bash
 git clone https://github.com/marcosbelfastdev/erbium-client.git
