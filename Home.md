@@ -1,48 +1,41 @@
----
+# 🧪 Erbium API – Overview
 
-## **Getting-Started.md**
-```markdown
-# Getting Started
-
-This page walks you through setting up the **Erbium API** framework and running your first test.
+Welcome to the **Erbium API** Wiki!  
+A modular, fluent testing framework for **RESTful APIs** with first-class support for **Java**, **JUnit 5**, and **Postman collections**.
 
 ---
 
-## Prerequisites
-- **Java 21** (or compatible with your branch target)
-- **Maven 3.9+**
-- Internet connection to pull dependencies
-- A GitHub account if you want to fork the repository
+## ✨ Key Features
+
+| Feature | Description |
+|---------|-------------|
+| **Fluent Syntax** | Build readable tests with chainable methods. |
+| **Postman-Compatible** | Import/export Postman collections and environments. |
+| **Dynamic Variables** | Manage test data across requests automatically. |
+| **Triggers & Hooks** | Run pre- and post-request logic. |
+| **JUnit 5 Integration** | Plug directly into your CI/CD pipelines. |
+| **Output Routing** | Send logs to console, files, or custom reports. |
 
 ---
 
-## Installation
+## 🏗 Architecture
 
-### 1. Clone the Repository
-```bash
-git clone https://github.com/marcosbelfastdev/erbium-api.git
-cd erbium-api
-git checkout release/v0.2.0-alpha
-
-```markdown
-### 2. Or clone just the erbium-client repository which contains Erbium dependency
-```bash
-git clone https://github.com/marcosbelfastdev/erbium-client.git
-cd erbium-client
-git checkout master
-
-## First Test Example (JUnit)
-
-@Test
-void exampleLoginTest() {
-    Workspace workspace = new Workspace();
-    Workspace
-        .addCollection("Auth")
-        .addEndpoint("Login")
-          .setUrl("http://www.fakehost.com/login")
-          .getJsonRequest()
-            .setBody("{\"user\":\"test\",\"password\":\"pass\"}")
-            .backToEndpoint()
-        .submit();
-
-}
+```text
+╔════════════════╗
+║   Workspace    ║  – High-level container for all tests.
+╚═════╤══════════╝
+      │
+      ▼
+╔════════════════╗
+║  Collection    ║  – Group of related endpoints (e.g., "Auth API").
+╚═════╤══════════╝
+      │
+      ▼
+╔════════════════╗
+║   Endpoint     ║  – Defines HTTP method, URL, headers, body.
+╚═════╤══════════╝
+      │
+      ▼
+╔════════════════╗
+║ Request/Response║ – Executes the request and validates results.
+╚════════════════╝
