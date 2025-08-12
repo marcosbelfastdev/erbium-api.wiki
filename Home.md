@@ -23,3 +23,11 @@ This page walks you through setting up the **Erbium API** framework and running 
 git clone https://github.com/marcosbelfastdev/erbium-api.git
 cd erbium-api
 git checkout release/v0.2.0-alpha
+
+### 2. Or clone just the erbium-client repository which contains Erbium dependency
+```bash
+git clone https://github.com/marcosbelfastdev/erbium-client.git
+cd erbium-client
+git checkout master
+
+
