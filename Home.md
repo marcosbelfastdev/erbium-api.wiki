@@ -31,4 +31,15 @@ git clone https://github.com/marcosbelfastdev/erbium-client.git
 cd erbium-client
 git checkout master
 
+## First Test Example (JUnit)
 
+@Test
+void exampleLoginTest() {
+    Workspace.create()
+        .collection("Auth")
+        .endpoint("Login")
+        .post("/login")
+        .body("{\"user\":\"test\",\"password\":\"pass\"}")
+        .submit();
+
+}
