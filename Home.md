@@ -35,11 +35,14 @@ git checkout master
 
 @Test
 void exampleLoginTest() {
-    Workspace.create()
-        .collection("Auth")
-        .endpoint("Login")
-        .post("/login")
-        .body("{\"user\":\"test\",\"password\":\"pass\"}")
+    Workspace workspace = new Workspace();
+    Workspace
+        .addCollection("Auth")
+        .addEndpoint("Login")
+          .setUrl("http://www.fakehost.com/login")
+          .getJsonRequest()
+            .setBody("{\"user\":\"test\",\"password\":\"pass\"}")
+            .backToEndpoint()
         .submit();
 
 }
