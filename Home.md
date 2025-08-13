@@ -169,7 +169,7 @@ Licensed under the **MIT License**. See the `LICENSE` file.
 ---
 
 ## 🏢 Commercial Support
-*"Erbium Testing"* is a registered trademark of **Marcos Ghiraldelli**. The Github project and related repositories are proof of authorship. 
+*"Erbium Testing"* is a registered trademark of **Marcos Ghiraldelli**. The Github project (marcosbelfastdev) and related repositories are proof of authorship. 
 Official consulting, training, and support services are provided exclusively by the author.
 
 ---
